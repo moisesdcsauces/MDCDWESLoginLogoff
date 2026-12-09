@@ -85,7 +85,7 @@
         <h1 class="error__codigo">403</h1>
         <p class="error__titulo">Acceso prohibido</p>
         <p class="error__texto">No tienes permiso para ver esta carpeta o archivo.</p>
-        <!-- Desde el subdominio el inicio del proyecto es la raiz (/). Desde el dominio principal es su carpeta (/MDCDWESProyectoLoginLogoffTema5/) -->
+        <!-- Desde el subdominio el inicio del proyecto es la raiz (/). Desde el dominio principal es su carpeta (/MDCDWESLoginLogoff/) -->
         <a class="error__boton" id="volverInicio" href="/">Volver al inicio del proyecto</a>
     </main>
 
@@ -93,8 +93,8 @@
 
     <script>
         // Si la pagina se ve desde la carpeta del proyecto en el dominio principal, el inicio esta en esa carpeta
-        if (location.pathname.indexOf('/MDCDWESLoginLogoffTema/') === 0) {
-            document.getElementById('volverInicio').href = '/MDCDWESLoginLogoffTema/';
+        if (location.pathname.indexOf('/MDCDWESLoginLogoff/') === 0) {
+            document.getElementById('volverInicio').href = '/MDCDWESLoginLogoff/';
         }
     </script>
 </body>

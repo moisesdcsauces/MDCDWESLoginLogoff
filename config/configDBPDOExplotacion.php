@@ -6,7 +6,7 @@
  * El servidor es localhost porque la base de datos está en el mismo servidor que la web
  */
 
-define('HOST', "mysql:host=localhost;dbname=DBMDCDWESLoginLogoffTema;charset=utf8mb4");
-define('USER', "userMDCDWESLoginLogoffTema");
+define('HOST', "mysql:host=localhost;dbname=DBMDCDWESLoginLogoff;charset=utf8mb4");
+define('USER', "UserMDCDWESLoginLogoff");
 define('PASS', "paso1234@@@");
 ?>

@@ -1,8 +1,8 @@
 -- Creacion de la base de datos
-CREATE DATABASE IF NOT EXISTS DBMDCDWESLoginLogoffTema;
+CREATE DATABASE IF NOT EXISTS DBMDCDWESLoginLogoff;
 
 -- Uso de la base de datos
-USE DBMDCDWESLoginLogoffTema;
+USE DBMDCDWESLoginLogoff;
 
 -- Creacion de la tabla T02_Departamento
 CREATE TABLE IF NOT EXISTS T02_Departamento (
@@ -26,10 +26,10 @@ CREATE TABLE IF NOT EXISTS T01_Usuario (
 ) ENGINE=InnoDB;
 
 -- Creacion del usuario para la aplicación
-CREATE USER IF NOT EXISTS 'userMDCDWESLoginLogoffTema'@'%' IDENTIFIED BY 'paso';
+CREATE USER IF NOT EXISTS 'UserMDCDWESLoginLogoff'@'%' IDENTIFIED BY 'paso';
 
 -- Asignacion de permisos al usuario sobre la base de datos
-GRANT ALL PRIVILEGES ON DBMDCDWESLoginLogoffTema.* TO 'userMDCDWESLoginLogoffTema'@'%';
+GRANT ALL PRIVILEGES ON DBMDCDWESLoginLogoff.* TO 'UserMDCDWESLoginLogoff'@'%';
 
 -- Fuerza al motor a leer los cambios recientes y aplicarlos al instante sin necesidad de reiniciar el servidor.
 FLUSH PRIVILEGES;

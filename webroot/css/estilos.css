@@ -1,0 +1,212 @@
+/* ============================================
+   PROYECTO TEMA 3 — DWES
+   ============================================ */
+/* ---------- Cabecera: logo a la izquierda y titulo centrado ---------- */
+/* Cabecera mas alta que la del portfolio (60px) para que el logo se lea */
+:root {
+    --altura-cabecera: 80px;
+}
+
+.cabecera__contenedor {
+    max-width: none;
+    margin: 0;
+    justify-content: flex-start;
+    padding-left: 20px;
+}
+
+.cabecera__logo {
+    display: block;
+    height: 72px;
+    width: auto;
+}
+
+/* El titulo se centra respecto a todo el header, no respecto al hueco que deja el logo */
+.cabecera__titulo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    padding: 0;
+    border: none;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* En pantallas estrechas se reduce todo para que el titulo no pise el logo */
+@media (max-width: 600px) {
+    .cabecera__logo {
+        height: 50px;
+    }
+
+    .cabecera__titulo {
+        left: auto;
+        right: 20px;
+        transform: translateY(-50%);
+        font-size: 18px;
+    }
+}
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+th {
+    background-color: #474a8a; /* Color oficial de PHP */
+    color: white;
+}
+.btn {
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 14px;
+}
+
+.btn-ejecutar { background-color: #28a745; }
+.btn-codigo { background-color: #17a2b8; }
+.btn:hover { opacity: 0.8; }
+
+/* ---------- Campos de los formularios (login, registro, editar perfil, cambiar contraseña) ---------- */
+/* El main del portfolio es flex y el recuadro blanco se encogia hasta lo que ocupaba su contenido.
+   Con width 100% ocupa todo el ancho hasta su max-width (900px) y los formularios ganan espacio */
+.container {
+    width: 100%;
+}
+
+/* Cada campo es un bloque de ancho fijo y centrado, con la etiqueta encima de la caja.
+   Asi todas las cajas empiezan en el mismo sitio aunque las etiquetas tengan distinta longitud */
+/* width 100% con max-width: en pantalla grande mide 500px y en el movil ocupa todo el ancho disponible */
+.campo {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 10px auto;
+    text-align: left;
+}
+
+/* La etiqueta es pequeña y gris: indica que hay que poner, pero no es lo importante */
+.campo label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #777777;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Lo que escribe el usuario va mas grande que la etiqueta para que destaque */
+.campo input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    font-size: 20px;
+    color: #222222;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+/* Al escribir en un campo, el borde se pone morado para saber donde estas */
+.campo input:focus {
+    outline: none;
+    border-color: #777bb4;
+    box-shadow: 0 0 0 2px rgba(119, 123, 180, 0.25);
+}
+
+/* ---------- Inicio público (antes estaba en un <style> dentro del index del Tema 5) ---------- */
+.container {
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.container__imagen {
+    display: block;
+    max-width: 100%;
+    margin: 30px auto 0;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-ejecutar { background-color: #0d6efd; }
+.btn-ejecutar:hover { background-color: #0b5ed7; }
+.btn-registro { background-color: #198754; }
+.btn-registro:hover { background-color: #157347; }
+
+/* Selector de idioma de la cabecera */
+.idioma {
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bandera {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.bandera img {
+    display: block;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+}
+
+.bandera:hover {
+    opacity: 1;
+}
+
+.bandera--activa {
+    opacity: 1;
+    transform: scale(1.3);
+}
+
+.bandera--activa img {
+    box-shadow: 0 0 0 2px white;
+}
+
+@media (max-width: 600px) {
+    .idioma {
+        margin-right: 10px;
+        gap: 8px;
+    }
+
+    .bandera img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .cabecera__titulo {
+        right: 125px;
+    }
+}

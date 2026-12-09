@@ -1,1 +1,4 @@
 .vscode
+
+# Ficheros temporales de la aplicacion
+tmp/*
