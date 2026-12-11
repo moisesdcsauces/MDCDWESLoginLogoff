@@ -9,6 +9,7 @@
 
 // Configuración de la aplicación: controladores y vistas
 require_once 'config/confAPP.php';
+require_once 'config/configDBPDOClase.php';
 
 session_start();
 
