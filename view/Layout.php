@@ -15,7 +15,7 @@
         <header id="site-header" class="cabecera">
             <div class="cabecera__contenedor">
                 <a href="indexLoginLogoff.php"><img class="cabecera__logo" src="webroot/images/logoLoginLogoff.webp" alt="Aplicación Login Logoff"></a>
-                <h2 class="cabecera__titulo">Inicio Público</h2>
+                <h2 class="cabecera__titulo"><?php echo $aTitulos[$_SESSION['paginaEnCurso']]; ?></h2>
 
                 <?php if ($_SESSION['paginaEnCurso'] === 'inicioPublico') { ?>
                 <!-- Selector de idioma: cada bandera es un botón submit con name="idioma" -->
