@@ -10,7 +10,7 @@
 // Configuración de la aplicacion: controladores, vistas y títulos
 require_once 'config/confAPP.php';
 // Configuración de la base de datos (cambiar a configDBPDOClase.php en clase)
-require_once 'config/configDBPDOCasa.php';
+require_once 'config/configDBPDOClase.php';
 // Librería de validación de formularios
 require_once 'core/231018libreriaValidacion.php';
 

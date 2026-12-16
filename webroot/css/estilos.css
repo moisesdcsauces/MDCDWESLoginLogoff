@@ -243,3 +243,111 @@ th {
 .btn-editar:hover { background-color: #9a3412; }
 .btn-cerrar { background-color: #dc3545; }
 .btn-cerrar:hover { background-color: #b02a37; }
+
+/* ---------- Detalle (estilos adaptados de LoginLogoffTema5) ---------- */
+.detalle {
+    max-width: 950px;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+.detalle h2 {
+    color: #777bb4;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.detalle__tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.detalle__tabla th,
+.detalle__tabla td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    word-break: break-word;
+}
+
+.detalle__tabla th {
+    background-color: #777bb4;
+    color: white;
+    font-weight: bold;
+}
+
+.detalle__tabla tr:nth-child(even) {
+    background-color: #f8f9fc;
+}
+
+.detalle__tabla td:first-child {
+    width: 20%;
+    font-weight: bold;
+}
+
+.detalle h3 {
+    color: #474a8a;
+    margin-top: 25px;
+}
+
+.detalle__tabla pre {
+    background-color: #f4f4fb;
+    color: #333;
+    border-left: 3px solid #777bb4;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-size: 13px;
+    margin: 0;
+}
+
+.detalle__vacio {
+    color: #999;
+    font-style: italic;
+    padding: 10px;
+    background-color: #f8f9fc;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border-left: 3px solid #ccc;
+}
+
+.detalle__form {
+    margin-bottom: 20px;
+}
+
+.detalle__form .btn-volver {
+    padding: 10px 20px;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    background-color: #6c757d;
+}
+
+.detalle__form .btn-volver:hover {
+    background-color: #5c636a;
+}
+
+.detalle__btn-phpinfo {
+    display: inline-block;
+    background-color: #474a8a;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.detalle__btn-phpinfo:hover {
+    background-color: #363970;
+}

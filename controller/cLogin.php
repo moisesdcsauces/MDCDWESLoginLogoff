@@ -30,7 +30,7 @@ $aUsuario = null;
 // Procesamiento del formulario cuando se pulsa iniciar sesión
 if (isset($_REQUEST['login'])) {
     // Validación del formato de los campos mediante la librería
-    $aErrores['usuario'] = validacionFormularios::comprobarAlfabetico($_REQUEST['usuario'], 8, 4, 1);
+/*    $aErrores['usuario'] = validacionFormularios::comprobarAlfabetico($_REQUEST['usuario'], 8, 4, 1);
     $aErrores['password'] = validacionFormularios::comprobarAlfaNumerico($_REQUEST['password'], 16, 4, 1);
 
     // Validar espacios en el usuario
@@ -102,19 +102,20 @@ if ($entradaOK) {
         $consulta->execute([':usuario' => $aUsuario['T01_CodUsuario']]);
         $_SESSION['usuarioMDCDWESLoginLogoff'] = $consulta->fetch(PDO::FETCH_ASSOC);
 
-        // se cambia la pagina en curso y se vuelve al controlador principal
+        */ // se cambia la pagina en curso y se vuelve al controlador principal
         $_SESSION['paginaAnterior'] = $_SESSION['paginaEnCurso'];
         $_SESSION['paginaEnCurso'] = 'inicioPrivado';
-        unset($miDB);
+        // unset($miDB);
         header('Location: indexLoginLogoff.php');
         exit;
+        /*
     } catch (PDOException $miExcepcionPDO) {
         // Si falla la actualización no dejamos entrar y mostramos el error en el formulario
         $aErrores['password'] = "Error de conexión: " . $miExcepcionPDO->getMessage();
     } finally {
         unset($miDB);
-    }
+    }*/
 }
 
-require_once $aVistas['layout'];
+require_once $aVistas['layout']; 
 ?>
