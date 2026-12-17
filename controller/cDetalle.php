@@ -5,8 +5,15 @@
 
 if (isset($_REQUEST['btnVolver'])) {
     // en caso de que si, vuelve al inicio privado
+    $_SESSION['paginaAnterior'] = $_SESSION['paginaEnCurso'];
     $_SESSION['paginaEnCurso'] = 'inicioPrivado';
-    header('Location: ' . $_SERVER['PHP_SELF']);
+    header('Location: indexLoginLogoff.php');
+    exit;
+}
+
+// El enlace de la vista abre phpinfo() en otra pestaña: se muestra y no se carga el layout
+if (isset($_REQUEST['ver_phpinfo'])) {
+    phpinfo();
     exit;
 }
 

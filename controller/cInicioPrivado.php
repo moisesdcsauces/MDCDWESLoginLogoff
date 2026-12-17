@@ -23,10 +23,10 @@ if (isset($_REQUEST['cerrarSesion'])) {
 }
 
 // se pasa a la pagina de detalle
-if (isset($_POST['detalle'])) {
+if (isset($_REQUEST['detalle'])) {
     $_SESSION['paginaAnterior'] = 'inicioPrivado';
     $_SESSION['paginaEnCurso'] = 'detalle';
-    header('Location: indexLoginLogoff.php', true, 303);
+    header('Location: indexLoginLogoff.php');
     exit;
 }
 
