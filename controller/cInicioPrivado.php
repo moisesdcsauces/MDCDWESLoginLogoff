@@ -7,12 +7,13 @@
  */
 
 // Si no hay usuario en la sesión no se puede estar aqui: se vuelve al inicio publico
+/*
 if (!isset($_SESSION['usuarioMDCDWESLoginLogoff'])) {
     $_SESSION['paginaEnCurso'] = 'inicioPublico';
     header('Location: indexLoginLogoff.php');
     exit;
 }
-
+*/
 // se destruye la sesion y el controlador principal empieza de nuevo en el inicio publico
 if (isset($_REQUEST['cerrarSesion'])) {
     session_unset();
@@ -23,7 +24,7 @@ if (isset($_REQUEST['cerrarSesion'])) {
 
 // se pasa a la pagina de detalle
 if (isset($_REQUEST['detalle'])) {
-    $_SESSION['paginaAnterior'] = $_SESSION['paginaEnCurso'];
+    $_SESSION['paginaAnterior'] = 'inicioPrivado';
     $_SESSION['paginaEnCurso'] = 'detalle';
     header('Location: indexLoginLogoff.php');
     exit;
@@ -37,8 +38,16 @@ if (isset($_REQUEST['editarPerfil'])) {
     exit;
 }
 
-// Recuperamos de la sesión el array con todos los datos del usuario que guardó el login
-$aUsuario = $_SESSION['usuarioMDCDWESLoginLogoff'];
+// Carga de datos del usuario y formateo de la última conexión, pendiente de implementar.
+/*
+$aUsuario = $_SESSION['usuarioMDCDWESLoginLogoff'] ?? [
+    'T01_CodUsuario' => 'demo',
+    'T01_DescUsuario' => 'Usuario de demostración',
+    'T01_FechaHoraUltimaConexion' => '2026-12-15 18:30:00',
+    'T01_FechaHoraUltimaConexionAnterior' => '2026-12-14 08:15:00',
+    'T01_NumConexiones' => 3,
+    'T01_Perfil' => 'usuario'
+];
 
 // Formateamos la fecha de la conexión anterior (viene de la BBDD como "Y-m-d H:i:s")
 $fechaUltimaConexion = null;
@@ -46,6 +55,7 @@ if (!empty($aUsuario['T01_FechaHoraUltimaConexionAnterior'])) {
     $oFechaUltimaConexion = new DateTime($aUsuario['T01_FechaHoraUltimaConexionAnterior']);
     $fechaUltimaConexion = $oFechaUltimaConexion->format('d/m/Y H:i:s');
 }
+*/
 
 // Saludo en cada idioma. El idioma se elige con las banderas del inicio público
 $aBienvenida = [

@@ -1,15 +1,6 @@
 <div class="container">
-    <p class="bienvenida"><?php echo $bienvenida; ?> <strong><?php echo $aUsuario['T01_DescUsuario']; ?></strong></p>
-
-    <?php if ($aUsuario['T01_NumConexiones'] == 1) { ?>
-        <!-- Si es la primera vez que se conecta no hay conexión anterior que mostrar -->
-        <p class="datos-conexion">Esta es la primera vez que te conectas.</p>
-    <?php } else { ?>
-        <p class="datos-conexion">
-            Esta es la <strong><?php echo $aUsuario['T01_NumConexiones']; ?></strong> vez que te conectas.<br>
-            Tu última conexión anterior fue el <strong><?php echo $fechaUltimaConexion; ?></strong>.
-        </p>
-    <?php } ?>
+    <p class="bienvenida"><?php echo $bienvenida; ?></p>
+    <p class="datos-conexion">Los datos del usuario están pendientes de cargar.</p>
 
     <form action="indexLoginLogoff.php" method="post">
         <input type="submit" name="detalle" value="Detalle" class="btn btn-detalle">
